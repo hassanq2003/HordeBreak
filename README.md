@@ -56,26 +56,5 @@ Team up with another player in **2-player co-op** and try to survive the horde t
 - JavaScript
 - Browser-based game technologies
 
-## 🌐 Play the Game
-
-**Coming soon to CrazyGames**
-
-## 📸 Screenshots
-
-_Add gameplay screenshots here._
-
-## 🚧 Development Status
-
-HORDEBREAK is currently being prepared for submission to **CrazyGames**.
-
-More features, balancing, polish, and improvements are still being worked on.
-
-## 💡 Feedback
-
-Feedback and suggestions are welcome!
-
-If you enjoy horde shooters, roguelite progression, or browser games, give HORDEBREAK a try and let me know what you think.
-
----
 
 **HORDEBREAK** — How long can you survive?
